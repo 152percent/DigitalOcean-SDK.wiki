@@ -4,8 +4,8 @@ This is currently a living document to help me plan out the development and arch
 
 In the existing SDK there are several areas of focus:
 
-* Authentication
 * Models
+* Authentication
 * Validators
 * Service
 * Queries
