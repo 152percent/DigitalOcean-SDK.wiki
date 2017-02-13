@@ -1,6 +1,6 @@
 # State of the Union
 
-This is currently a live document to help me plan out the development and architecture of the SDK.
+This is currently a living document to help me plan out the development and architecture of the SDK.
 
 In the existing SDK there are several areas of focus:
 
