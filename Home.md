@@ -1,1 +1,1 @@
-Welcome to the DigitalOcean-SDK wiki!
+This is currently a live document to help me plan out the development and architecture of the SDK.
